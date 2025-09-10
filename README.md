@@ -69,3 +69,7 @@ Given a DNA strand, its transcribed RNA strand is formed by replacing each nucle
 ### Based on
 
 Hyperphysics - https://web.archive.org/web/20220408112140/http://hyperphysics.phy-astr.gsu.edu/hbase/Organic/transcription.html
+
+### Tests passed
+
+![Tests](./assets/tests.png)
